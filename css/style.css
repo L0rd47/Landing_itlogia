@@ -1,0 +1,163 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Arial, serif;
+}
+
+img {
+    vertical-align: bottom;
+}
+
+.main {
+    background: url("../images/bg.png") center / cover;
+}
+
+.header {
+    padding: 34px 0;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.logo {
+    margin-right: 282px;
+}
+
+.menu {
+    display: inline-block;
+}
+
+.menu-item {
+    margin-right: 51px;
+    display: inline-block;
+}
+
+.menu-item a {
+    text-decoration: none;
+    font-size: 16px;
+    color: rgb(237, 224, 248);
+    line-height: 1.2;
+    text-align: left;
+    cursor: pointer;
+}
+
+.intro {
+    padding: 150px 0 250px 0;
+}
+
+.intro-title {
+    max-width: 460px;
+    font-size: 45px;
+    color: rgb(255, 255, 255);
+    font-weight: bold;
+    line-height: 1.222;
+    text-align: left;
+    margin-bottom: 88px;
+}
+
+.intro-text {
+    font-size: 16px;
+    color: rgb(255, 255, 255);
+    line-height: 1.5;
+    text-align: left;
+    display: inline-block;
+    margin-left: 14px;
+}
+
+.button {
+    width: 224px;
+    display: block;
+    margin-top: 99px;
+    padding: 22px;
+    background-color: inherit;
+    border: 2px solid #fff;
+    font-size: 16px;
+    color: rgb(255, 255, 255);
+    font-weight: bold;
+    line-height: 1.5;
+    text-align: center;
+    cursor: pointer;
+}
+
+.about {
+    padding: 140px 0 143px 0;
+}
+
+.about-title {
+    font-size: 35px;
+    color: rgb(139, 103, 214);
+    font-weight: bold;
+    line-height: 1.571;
+    text-align: left;
+    margin-bottom: 75px;
+}
+
+.about ul {
+    list-style: none;
+}
+
+.about-item {
+    margin-bottom: 26px;
+    font-size: 16px;
+    color: rgb(49, 27, 94);
+    line-height: 1.5;
+    text-align: left;
+}
+
+.about-item img {
+    margin-right: 16px;
+}
+
+.footer {
+    background: url("../images/bg2.png") center / cover;
+}
+
+.footer-container {
+    padding: 140px 0 140px 0;
+}
+
+.footer-container .container {
+    border-radius: 20px;
+    background-color: rgb(255, 255, 255);
+    padding: 60px 0 44px 0;
+}
+
+.footer-title {
+    font-size: 35px;
+    color: rgb(139, 103, 214);
+    font-weight: bold;
+    line-height: 1.571;
+    text-align: center;
+    margin: 0 auto 10px auto;
+}
+
+.footer-text {
+    font-size: 16px;
+    color: rgb(49, 27, 94);
+    line-height: 1.5;
+    text-align: center;
+    max-width: 570px;
+    margin: 30px auto 0 auto;
+}
+
+.button.button-footer{
+    border-color: #b180e4;
+    color: #b180e4;
+    margin: 40px auto 0 auto;
+}
+
+.footer-logo {
+    padding: 46px 0;
+    border-top: 1px solid rgba(255, 255, 255, 0.2);
+    text-align: center;
+}
+
+.footer .container {
+    max-width: 996px;
+}
